@@ -1,0 +1,3 @@
+siteId: 59508c2e-49a6-45f3-b438-f0e3170ffa6b
+preview: https://bin-sheikh-2dxpzp-preview.freebuff.site
+production: https://bin-sheikh-2dxpzp.freebuff.site
